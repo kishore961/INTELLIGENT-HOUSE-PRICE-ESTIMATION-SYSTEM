@@ -1,79 +1,100 @@
 # INTELLIGENT HOUSE PRICE ESTIMATION SYSTEM
 
-## Project Title:
-Intelligent House Price Estimation System
-
-## Project Overview:
-The Intelligent House Price Estimation System predicts the price of houses using Machine Learning algorithms. It helps buyers, sellers, and real estate agents estimate property values accurately based on features such as location, area, number of bedrooms, and other amenities.
-
-## Problem Statement:
 House prices vary depending on multiple factors, making accurate price estimation difficult. Manual estimation may lead to incorrect pricing and poor decision-making. This project aims to develop an intelligent system that predicts house prices using historical housing data and machine learning techniques, providing reliable and efficient price estimates.
 
-## Project Objectives:
-- Predict house prices accurately.
-- Analyze housing features and market trends.
-- Reduce manual effort in property valuation.
-- Provide a user-friendly interface for price prediction.
+# 🏠 Intelligent House Price Estimation System
 
-## Technologies Used:
-*Frontend:* HTML, CSS, Bootstrap, JavaScript
+## 🛠️ Technologies Used
+- **Frontend:** HTML5, CSS3, Bootstrap 5, JavaScript
+- **Backend:** Python, Flask
+- **Database:** MySQL
+- **Machine Learning:** Scikit-learn, Pandas, NumPy
+- **ML Algorithm:** Random Forest Regression
+- **Tools:** VS Code, MySQL Workbench, Git, GitHub
 
-*Backend:* Python, Flask
+## ✨ Features
+- User registration and secure login.
+- User profile management.
+- Enter property details for price estimation.
+- Predict house prices using Machine Learning.
+- Location-based price estimation.
+- Property details management.
+- View previous prediction history.
+- Admin dashboard for user management.
+- Manage housing datasets.
+- Generate prediction reports.
 
-*Database:* MySQL
+## ⚙️ How It Works
+1. User registers and logs into the application.
+2. Enters house details such as location, area, bedrooms, bathrooms, and property type.
+3. System collects the property information.
+4. Data preprocessing prepares the input features.
+5. Machine Learning model analyzes the property details.
+6. Random Forest Regression predicts the estimated house price.
+7. Predicted price is displayed in Indian Rupees (INR).
+8. Prediction history is stored in the database.
+9. Admin manages users, datasets, and reports.
 
-## User identification:
-Admin:
-Manage user accounts,
-Manage property datasets,
-Monitor prediction results and
-Generate and view reports.
+## 📚 What I Learned
+- Python programming and Flask development.
+- Building web applications using HTML, CSS, and JavaScript.
+- Machine Learning model development.
+- Random Forest Regression.
+- Data preprocessing and feature selection.
+- MySQL database design and integration.
+- Connecting frontend with backend.
+- Implementing user authentication.
+- Developing prediction history and admin dashboards.
+- Applying Machine Learning to real-world problems.
 
-User:
-Register and login,
-Enter house details,
-Predict house prices and
-View prediction history.
+## 🚀 How to Run the Project
 
-## Module idetification:
+### Prerequisites
+- Python 3.x
+- MySQL Server
+- MySQL Workbench
+- VS Code
 
-## Module 1: User Management
+### 1. Clone the Repository
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+cd HousePriceIQ
+```
 
-Purpose: Manages user registration, login, and profile details.
+### 2. Create Virtual Environment
+```bash
+python -m venv venv
+```
 
-Functions:
-User Registration,
-User Login,
-Profile Management and
-Authentication.
+### 3. Activate Virtual Environment (Windows)
+```bash
+venv\Scripts\activate
+```
 
-## Module 2: House Data Management
+### 4. Install Dependencies
+```bash
+pip install -r requirements.txt
+```
 
-Purpose: Collects and manages property information for prediction.
+### 5. Configure MySQL Database
+- Start MySQL Server.
+- Open MySQL Workbench.
+- Create the project database.
+- Import or execute the provided SQL file.
+- Configure database credentials in the application.
 
-Functions:
-Enter Property Details,
-Update Property Information,
-View Property Records and
-Manage House Features.
+### 6. Run the Application
+```bash
+python app.py
+```
 
-## Module 3: House Price Estimation
+### 7. Open in Browser
+```text
+http://127.0.0.1:5000
+```
 
-Purpose: Predicts house prices using machine learning algorithms.
+## 🎥 Project Demo Video
 
-Functions:
-Data Preprocessing,
-Feature Selection,
-Price Prediction and
-Display Estimated Price.
+▶️ [Watch House Price Estimation System Demo](YOUR_VIDEO_LINK_HERE)
 
-## Module 4: Reports & Administration
-
-Purpose: Provides reports and administrative controls.
-
-Functions:
-View Prediction History,
-Generate Reports,
-Manage Users,
-Manage Datasets and
-System Monitoring.
+*Add your project demonstration video link here.*

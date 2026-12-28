@@ -1,8 +1,7 @@
-# INTELLIGENT HOUSE PRICE ESTIMATION SYSTEM
+# 🏠 INTELLIGENT HOUSE PRICE ESTIMATION SYSTEM
 
   House prices vary depending on multiple factors, making accurate price estimation difficult. Manual estimation may lead to incorrect pricing and poor decision-making. This project aims to develop an intelligent system that predicts house prices using historical housing data and machine learning techniques, providing reliable and efficient price estimates.
 
-# 🏠 Intelligent House Price Estimation System
 
 ## 🛠️ Technologies Used
 - **Frontend:** HTML5, CSS3, Bootstrap 5, JavaScript
